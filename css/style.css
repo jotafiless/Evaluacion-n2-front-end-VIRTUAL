@@ -1,0 +1,70 @@
+body {
+    background-color: whitesmoke;
+    font-family: Arial;
+
+}
+
+.contenedor {
+    width: 600px;
+    margin: auto;
+    margin-top: 100px;
+    padding: 40px;
+    border: 7px solid salmon;
+    background-color: sandybrown;
+    text-align: center;
+
+}
+
+h1 {
+    color: black;
+
+}
+
+button {
+    background-color: salmon;
+    border: 3px solid black;
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input {
+    padding: 8px;
+}
+
+select {
+    padding: 8px;
+}
+
+#modal {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+
+}
+
+#contenido {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    margin-top: 200px;
+    padding: 30px;
+    text-align: center;
+
+}
+
+#caja {
+
+    width: 250px;
+    height: 150px;
+    background-color: white;
+    border: 5px solid black;
+    margin: auto;
+    line-height: 150px;
+    font-size: 25px;
+
+}

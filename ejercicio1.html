@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/ejercicio1.js"></script>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Validacion Formulario</h1>
+        <input type="text" id="txt1" placeholder="Ingrese nombre">
+        <br>
+        <input type="text" id="txt2" placeholder="Ingrese apellido">
+        <br><br>
+        <input type="checkbox" id="check1">
+        Aceptar terminos
+        <br><br>
+        <input type="checkbox" id="check2">
+        Confirmar datos
+        <br><br>
+        <select id="lista">
+            <option value="">Seleccione</option>
+            <option value="1">Opcion 1</option>
+            <option value="2">Opcion 2</option>
+            <option value="3">Opcion 3</option>
+        </select>
+        <br><br>
+        <button onclick="validar()">
+            Validar
+        </button>
+    </div>
+    <div id="modal">
+        <div id="contenido">
+            <h2>Correcto</h2>
+            <p>Todos los datos fueron ingresados</p>
+            <button onclick="cerrar()">
+                Cerrar
+            </button>
+        </div>
+    </div>
+</body>
+</html>
